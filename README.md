@@ -2,7 +2,7 @@
 
 웹툰 배경과 카메라, 조명을 조절하고 장면을 이미지로 저장할 수 있는 Windows용 3D 편집기입니다.
 
-**[Windows 64비트 설치 파일 다운로드 · 5.4.1](https://github.com/deok9113/CutStudio-Updates/raw/refs/heads/main/CutStudio-Setup-5.4.1-x64.exe)**
+**[Windows 64비트 설치 파일 다운로드 · 5.4.2](https://github.com/deok9113/CutStudio-Updates/raw/refs/heads/main/CutStudio-Setup-5.4.2-x64.exe)**
 
 ## 처음 설치할 때
 
@@ -22,4 +22,4 @@
 
 **설치 파일 SHA-256**
 
-9F78AB270422C1CD046CC4A88ABB0D6C53A094120A59FA406C1356429BCC44E0
+D39D1B85AFC0C5D2138A0F0222788780D02AAFEC48C2EB84A6457E43C40F4B21
