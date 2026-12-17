@@ -2,12 +2,12 @@
 
 웹툰 배경과 카메라, 조명을 조절하고 장면을 이미지로 저장할 수 있는 Windows용 3D 편집기입니다.
 
-**[Windows 64비트 설치 파일 다운로드 · 5.4.6](https://github.com/deok9113/CutStudio-Updates/raw/refs/heads/main/CutStudio-Setup-5.4.6-x64.exe)**
+**[Windows 64비트 설치 파일 다운로드 · 5.4.7](https://github.com/deok9113/CutStudio-Updates/raw/refs/heads/main/CutStudio-Setup-5.4.7-x64.exe)**
 
 ## 처음 설치할 때
 
 1. 설치 파일을 열고 **설치**를 누르세요. 설치가 끝나면 **실행**을 누르세요.
-2. 카메라 탭에서 왼쪽 드래그로 시점을 돌리고 Shift를 누른 채 드래그로 화면을 옮기세요. 물체 편집(Space)에서 물체를 클릭해 선택하고 이동(M)을 누른 뒤 끌어 옮길 수 있습니다.
+2. 기본 카메라 도구는 화면 이동입니다. 왼쪽 버튼으로 끌면 화면이 이동하고 휠 버튼으로 끌면 시점이 돌아갑니다. 물체 편집(Space)에서 물체를 클릭해 선택하고 이동(M)을 누른 뒤 끌어 옮길 수 있습니다.
 3. 상단 **렌더**에서 Cycles로 조명을 계산하고 PNG로 저장할 수 있습니다.
 
 기본 편집에는 WebView2가 필요합니다. Cycles를 쓰려면 Blender가 필요합니다. 설치되어 있지 않으면 설치 과정에서 인터넷으로 내려받을 수 있습니다.
@@ -22,4 +22,4 @@
 
 **설치 파일 SHA-256**
 
-F24C1B6B7CEA64995394F7BDEC7F773CEB9F65103F30127E5DE3D628AEE8D992
+682D082521DB6343FACE16BE871F5C49A2E6F8670BC347B1D1C988625DC991CB
