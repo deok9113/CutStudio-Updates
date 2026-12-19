@@ -2,7 +2,7 @@
 
 웹툰 배경과 카메라, 조명을 조절하고 장면을 이미지로 저장할 수 있는 Windows용 3D 편집기입니다.
 
-**[Windows 64비트 설치 파일 다운로드 · 5.5.5](https://github.com/deok9113/CutStudio-Updates/raw/refs/heads/main/CutStudio-Setup-5.5.5-x64.exe)**
+**[Windows 64비트 설치 파일 다운로드 · 5.5.6](https://github.com/deok9113/CutStudio-Updates/raw/refs/heads/main/CutStudio-Setup-5.5.6-x64.exe)**
 
 ## 처음 설치할 때
 
@@ -22,6 +22,11 @@
 - SKP 원본을 변환하려면 같은 PC에 SketchUp 데스크톱과 Blender가 설치되어 있어야 합니다. 웹용 SketchUp만으로는 변환할 수 없습니다.
 - 설치했는데도 경로를 찾지 못한다면 **3D 불러오기**에서 SKP를 고르고 **SketchUp.exe 찾기** 또는 **blender.exe 찾기**로 실제 설치된 프로그램을 선택하세요.
 - 프로그램이 없는 협업자에게는 모델을 불러온 뒤 **장면 저장**으로 만든 .cutscene을 보내세요. 받은 사람은 **열기**로 확인할 수 있습니다. GLB 파일도 **3D 불러오기**로 직접 열 수 있습니다.
+
+## 5.5.6 웹툰 연출 도감
+
+- 상단 **연출 도감**에서 38가지 구도와 조명을 미리 볼 수 있습니다. **내 장면**을 고르면 열린 장면으로 미리 봅니다.
+- 카드를 누르면 현재 장면에 적용됩니다. Ctrl+Z로 되돌리고 별표로 자주 쓰는 연출을 모으세요.
 
 ## 5.5.5 화면 필터와 부품 이름
 
@@ -132,4 +137,4 @@
 
 **설치 파일 SHA-256**
 
-EE8ECF795F012D964C735A6583944EFE6324FC812C28331834071B3A96F0F207
+E78A821E843F9535EC926D298D97EAE74D6210C35DB6BBD0D968EAC541254FEA
