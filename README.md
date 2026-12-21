@@ -2,7 +2,7 @@
 
 웹툰 배경과 카메라, 조명을 조절하고 장면을 이미지로 저장할 수 있는 Windows용 3D 편집기입니다.
 
-**[Windows 64비트 설치 파일 다운로드 · 5.5.11](https://github.com/deok9113/CutStudio-Updates/raw/refs/heads/main/CutStudio-Setup-5.5.11-x64.exe)**
+**[Windows 64비트 설치 파일 다운로드 · 12.18.2](https://github.com/deok9113/CutStudio-Updates/raw/refs/heads/main/CutStudio-Setup-12.18.2-x64.exe)**
 
 ## 처음 설치할 때
 
@@ -22,6 +22,10 @@
 - SKP 원본을 변환하려면 같은 PC에 SketchUp 데스크톱과 Blender가 설치되어 있어야 합니다. 웹용 SketchUp만으로는 변환할 수 없습니다.
 - 설치했는데도 경로를 찾지 못한다면 **3D 불러오기**에서 SKP를 고르고 **SketchUp.exe 찾기** 또는 **blender.exe 찾기**로 실제 설치된 프로그램을 선택하세요.
 - 프로그램이 없는 협업자에게는 모델을 불러온 뒤 **장면 저장**으로 만든 .cutscene을 보내세요. 받은 사람은 **열기**로 확인할 수 있습니다. GLB 파일도 **3D 불러오기**로 직접 열 수 있습니다.
+
+## 12.18.2 범위 파괴와 이동 미리보기
+
+구체, 원통, 직육면체, 검기 범위에 닿은 메시를 파쇄하고 파편의 충돌을 재생합니다. 원근 카메라에서 Cycles 네이티브 960px와 재구성 선명을 선택하면 지원 환경에서 이동 중 SDF와 메시를 함께 표시합니다. 이 기능은 실험 단계입니다. RTX 3060에서 시험했으며 다른 GPU의 동작과 성능은 달라질 수 있습니다. 구름·화염은 저장 후 기존 효과 화면으로 전환해서 사용합니다. 새 파괴 장면은 새 이름으로 저장하고 파괴·혼합 화면에서 다시 열어 주세요. Unreal 편집기용 CutBlast 플러그인은 포함하지 않습니다.
 
 ## 5.5.11 구름 모양을 따라 움직이는 그림자
 
@@ -168,4 +172,4 @@ Cloud Lab © 2026 Lovis Odin · MIT · https://github.com/lovisdotio/cloud-lab
 
 **설치 파일 SHA-256**
 
-73B08358F8666CB7B6D2B465AE165B01BCAC4FEDA45CFBE8F3B7DC530C95EAC2
+EE72010AE3837199A15B11F2BE8CF8C770FB3713913BF0E36E63A366FB850248
